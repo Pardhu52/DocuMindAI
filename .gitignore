@@ -1,0 +1,33 @@
+# Environment & Secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data & Logs (avoid committing private docs or temp outputs)
+*.pdf
+*.csv
+*.faiss
+*.pkl
+*.log
+.cache/

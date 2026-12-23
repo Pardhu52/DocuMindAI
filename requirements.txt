@@ -1,0 +1,22 @@
+# DocuMind AI — Windows-Compatible Pure-Python BM25 Local Testing Edition
+# No PyTorch, Sentence Transformers, FAISS, scikit-learn, or RAGAS native ML DLLs.
+# Compatible with Python 3.11/3.12 on Windows with Smart App Control enabled.
+
+# Core Web UI
+streamlit>=1.50.0,<2.0.0
+
+# PDF Processing & Recursive Chunking
+pymupdf>=1.24.0
+langchain-text-splitters>=0.3.0
+
+# Pure-Python BM25 Lexical Retrieval (zero compiled binaries)
+rank-bm25>=0.2.2
+
+# LLM Provider (Groq API) & Environment Config
+groq>=0.11.0
+python-dotenv>=1.0.0
+
+# Data & Interactive Charts
+numpy>=1.26.0
+pandas>=2.2.0
+plotly>=5.22.0
